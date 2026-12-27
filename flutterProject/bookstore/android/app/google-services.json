@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1016894377370",
+    "project_id": "firstproject-8acea",
+    "storage_bucket": "firstproject-8acea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016894377370:android:e204e7c55f651ba6907e23",
+        "android_client_info": {
+          "package_name": "com.example.bookstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgdAe-DUjCMBgC7kGlhcu-y2z0pEt9yDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016894377370:android:d484df40c33da8e6907e23",
+        "android_client_info": {
+          "package_name": "com.example.flutterfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgdAe-DUjCMBgC7kGlhcu-y2z0pEt9yDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,4 @@
+ <IfModule mod_headers.c>
+    Header set X-Test "Mahnoor"
+    Header set Access-Control-Allow-Origin "*"
+</IfModule>

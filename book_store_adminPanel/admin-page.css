@@ -1,0 +1,173 @@
+/* Extra styles for the new admin pages. Uses the same colour variables as dashboard.css,
+   so light/dark theme keeps working automatically. */
+.section-subtitle {
+  margin: 0.3rem 0 1.2rem;
+}
+.flash {
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--border-radius-2);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+.flash-success {
+  background: rgba(0, 200, 151, 0.15);
+  color: var(--clr-success);
+}
+.flash-error {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--clr-danger);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.data-table th {
+  padding: 0.8rem 0.5rem;
+  border-bottom: 2px solid var(--clr-light);
+  color: var(--clr-dark);
+  font-weight: 600;
+}
+.data-table td {
+  padding: 0.9rem 0.5rem;
+  border-bottom: 1px solid var(--clr-light);
+  color: var(--clr-dark-variant);
+  vertical-align: middle;
+}
+.data-table code {
+  background: var(--clr-light);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.dashboard_card_block {
+  overflow-x: auto;
+}
+.dashboard_card_block a {
+  color: var(--clr-primary);
+}
+
+.pill {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pill-pending {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--clr-warning);
+}
+.pill-processing {
+  background: rgba(71, 175, 245, 0.15);
+  color: var(--clr-primary-blue);
+}
+.pill-shipped {
+  background: rgba(130, 100, 255, 0.15);
+  color: #8264ff;
+}
+.pill-delivered {
+  background: rgba(0, 200, 151, 0.15);
+  color: var(--clr-success);
+}
+.pill-cancelled {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--clr-danger);
+}
+.stock-danger {
+  color: var(--clr-danger);
+  font-weight: 600;
+}
+.stars {
+  color: var(--clr-warning);
+  letter-spacing: 2px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.tabs a {
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  background: var(--clr-white);
+  border: var(--card-border-style);
+  font-size: 0.8rem;
+}
+.tabs a.on {
+  background: var(--clr-primary);
+  color: #fff;
+  border-color: var(--clr-primary);
+}
+
+.mini-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--clr-light);
+  color: var(--clr-dark) !important;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.mini-btn:hover {
+  background: var(--clr-primary);
+  color: #fff !important;
+}
+.mini-danger {
+  color: var(--clr-danger) !important;
+}
+.mini-btn i,
+.btn-add-book i,
+.action-btn i,
+.close-modal-x i {
+  font-size: 0.9rem;
+}
+.row-actions {
+  white-space: nowrap;
+}
+
+.status-form {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--clr-light);
+  padding-top: 12px;
+}
+.status-form select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--clr-light);
+  background: var(--clr-color-background);
+  color: var(--clr-dark);
+}
+.modal-form p {
+  margin-bottom: 0.5rem;
+}
+
+.bar {
+  display: inline-block;
+  width: 120px;
+  height: 8px;
+  border-radius: 6px;
+  background: var(--clr-light);
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+  background: var(--clr-primary);
+}
+.action-btn {
+  text-decoration: none;
+}
+form .action-btn {
+  width: 100%;
+}
